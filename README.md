@@ -1,1 +1,2 @@
-# project-1-ltpp
+# Project 1 LTPP
+
